@@ -1,0 +1,22 @@
+{
+  "name": "AIFoundry \u00b7 Project-Based AI Roadmap",
+  "short_name": "AIFoundry",
+  "description": "Flexible project-based AI learning roadmap with tasks, hours, projects, skills, resources, and backups.",
+  "start_url": "./?source=pwa",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f8fb",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

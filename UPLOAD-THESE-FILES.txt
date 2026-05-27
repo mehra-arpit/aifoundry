@@ -1,0 +1,18 @@
+AIFoundry v3 final
+
+Upload these files directly to your GitHub repository root:
+- index.html
+- manifest.webmanifest
+- service-worker.js
+- .nojekyll
+- icons/
+
+What changed in v3:
+- All weekly resources are clickable where URLs are available.
+- Every task now has a step-by-step guide.
+- Tasks include tentative time estimates.
+- Roadmap totals are calculated and shown in the app.
+- Week selector/save bug remains fixed.
+- Existing AIFoundry v1/v2 progress is preserved because the local storage key remains stable.
+
+After uploading, open your GitHub Pages URL with ?reset=1 once if your phone keeps showing an old cached version.
